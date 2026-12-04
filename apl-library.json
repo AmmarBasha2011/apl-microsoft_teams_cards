@@ -1,0 +1,20 @@
+{
+  "name": "microsoft_teams_cards",
+  "package": "microsoft-teams-cards",
+  "version": "1.0.0",
+  "title": "مكتبة microsoft_teams_cards — مكتبة microsoft_teams للغة APL للغة APL",
+  "description": "مكتبة microsoft_teams للغة APL. كلمات عربية للغة APL تلف حزمة microsoft_teams.",
+  "entry": "microsoft_teams_cards_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "microsoft-teams-cards"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "microsoft_teams_cards"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_teams_cards"
+}
